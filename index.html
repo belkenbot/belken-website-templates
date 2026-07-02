@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belken Websites — Portfolio</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0f1115;
+    color: #e8eaed;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+  }
+  .wrap { width: 100%; max-width: 760px; }
+  .eyebrow { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: #8b93a1; margin-bottom: .9rem; }
+  h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.08; font-weight: 650; letter-spacing: -.02em; margin-bottom: 1rem; }
+  p.lead { color: #aab2bf; font-size: 1.05rem; max-width: 52ch; margin-bottom: 2.4rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+  a.card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #171a21;
+    border: 1px solid #262b35;
+    border-radius: 14px;
+    padding: 1.4rem 1.4rem 1.5rem;
+    transition: border-color .18s ease, transform .18s ease, background .18s ease;
+  }
+  a.card:hover { border-color: #47506a; background: #1b1f27; transform: translateY(-2px); }
+  .card h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: .35rem; }
+  .card span { font-size: .9rem; color: #8b93a1; }
+  .card .go { margin-top: 1.1rem; font-size: .85rem; color: #7aa2ff; font-weight: 550; }
+  footer { margin-top: 2.6rem; font-size: .82rem; color: #6b7280; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">Belken Websites</div>
+    <h1>Fast, clean sites built for local businesses.</h1>
+    <p class="lead">Three live examples across the trades we build for. Each is a real, responsive page. Pick one to see the work.</p>
+    <div class="grid">
+      <a class="card" href="./plumbing/">
+        <h2>Plumbing</h2>
+        <span>Meridian Plumbing Co.</span>
+        <div class="go">View example &rsaquo;</div>
+      </a>
+      <a class="card" href="./hvac/">
+        <h2>HVAC</h2>
+        <span>Northline Heating &amp; Air</span>
+        <div class="go">View example &rsaquo;</div>
+      </a>
+      <a class="card" href="./law/">
+        <h2>Law</h2>
+        <span>Calder &amp; West</span>
+        <div class="go">View example &rsaquo;</div>
+      </a>
+    </div>
+    <footer>Built by Belken. Want one for your business? Reach out.</footer>
+  </main>
+</body>
+</html>
